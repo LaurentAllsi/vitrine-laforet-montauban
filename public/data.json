@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:28",
+ "generated_at": "2026-11-29T13:39",
  "vente": [
   {
    "id": "53032596",
@@ -225,6 +225,68 @@
    "qr": "img/53032403/qr.svg"
   },
   {
+   "id": "53046290",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046290",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 400.0,
+   "surface": 12.35,
+   "rooms": "1",
+   "criteria": "12 m², 1 pièce",
+   "new": true,
+   "exclusive": false,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 2ème étage d'une petite copropriété…",
+   "loyer_hc": "380,00",
+   "charges": "20,00",
+   "depot": "760,00",
+   "honoraires": "Honoraires locataire : 135,85 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53046290/photo0.jpg",
+    "img/53046290/photo1.jpg",
+    "img/53046290/photo2.jpg"
+   ],
+   "dpe": "img/53046290/dpe.svg",
+   "qr": "img/53046290/qr.svg"
+  },
+  {
+   "id": "53046271",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046271",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 400.0,
+   "surface": 11.77,
+   "rooms": "1",
+   "criteria": "12 m², 1 pièce",
+   "new": true,
+   "exclusive": false,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 1er étage d'une petite copropriété…",
+   "loyer_hc": "380,00",
+   "charges": "20,00",
+   "depot": "760,00",
+   "honoraires": "Honoraires locataire : 129,47 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53046271/photo0.jpg",
+    "img/53046271/photo1.jpg",
+    "img/53046271/photo2.jpg"
+   ],
+   "dpe": "img/53046271/dpe.svg",
+   "qr": "img/53046271/qr.svg"
+  },
+  {
    "id": "53042323",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/campsas/maison-5-pieces-53042323",
@@ -281,67 +343,6 @@
    ],
    "dpe": "img/52979246/dpe.svg",
    "qr": "img/52979246/qr.svg"
-  },
-  {
-   "id": "52562203",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-5-pieces-52562203",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 1000.0,
-   "surface": 172.54,
-   "rooms": "5",
-   "criteria": "173 m², 5 pièces, 3 chambres",
-   "new": false,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "Exclusivité, situé au sein d'un bel hôtel particulier en plein coeur du centre ville, cet appartement de 172m2 en rez de chaussée offre un cadre de vie exceptionnel. Le bien comprend : - un…",
-   "loyer_hc": "950,00",
-   "charges": "50,00",
-   "depot": "950,00",
-   "honoraires": "Honoraires locataire : 1 217,62 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/52562203/photo0.jpg",
-    "img/52562203/photo1.jpg",
-    "img/52562203/photo2.jpg"
-   ],
-   "dpe": "img/52562203/dpe.svg",
-   "qr": "img/52562203/qr.svg"
-  },
-  {
-   "id": "52399075",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-52399075",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 500.0,
-   "surface": 24.0,
-   "rooms": "1",
-   "criteria": "24 m², 1 pièce",
-   "new": false,
-   "exclusive": true,
-   "features": [
-    "Ascenseur",
-    "Meublé"
-   ],
-   "accroche": "",
-   "resume": "Montauban centre ville bel appartement meublé entièrement refait à neuf Cuisine équipée ouvert sur une pièce à vivre avec rangements et salle d'eau avec wc",
-   "loyer_hc": "460,00",
-   "charges": "40,00",
-   "depot": "920,00",
-   "honoraires": "Honoraires locataire : 264,00 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/52399075/photo0.jpg",
-    "img/52399075/photo1.jpg",
-    "img/52399075/photo2.jpg"
-   ],
-   "dpe": "img/52399075/dpe.svg",
-   "qr": "img/52399075/qr.svg"
   }
  ],
  "counts": {
