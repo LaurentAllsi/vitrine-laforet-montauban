@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-11-29T20:47",
+ "generated_at": "2026-11-30T15:57",
  "vente": [
+  {
+   "id": "53035357",
+   "kind": "vente",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/appartement-3-pieces-53035357",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 140000.0,
+   "surface": 55.0,
+   "rooms": "3",
+   "criteria": "55 m², 3 pièces, 2 chambres",
+   "new": true,
+   "exclusive": true,
+   "features": [
+    "Piscine"
+   ],
+   "accroche": "",
+   "resume": "À Montauban, découvrez cet appartement de 3 pièces de 55 m² situé au 2? et dernier étage d'une copropriété. Son environnement calme, son balcon et l'accès à une piscine constituent ses…",
+   "honoraires": "Honoraires à la charge du vendeur",
+   "terrain": "",
+   "photos": [
+    "img/53035357/photo0.jpg",
+    "img/53035357/photo1.jpg",
+    "img/53035357/photo2.jpg"
+   ],
+   "dpe": "img/53035357/dpe.svg",
+   "qr": "img/53035357/qr.svg"
+  },
   {
    "id": "53032596",
    "kind": "vente",
@@ -137,32 +165,6 @@
    ],
    "dpe": "img/53008304/dpe.svg",
    "qr": "img/53008304/qr.svg"
-  },
-  {
-   "id": "53008303",
-   "kind": "vente",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/appartement-1-piece-53008303",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 87500.0,
-   "surface": 19.0,
-   "rooms": "1",
-   "criteria": "19 m², 1 pièce",
-   "new": false,
-   "exclusive": true,
-   "features": [],
-   "accroche": "Investissez au coeur de Montauban !",
-   "resume": "Situé en hyper-centre, au 2/4 rue de l'Hôtel de Ville, ce charmant T1 bénéficie d'un emplacement recherché, à quelques pas de la Cathédrale et à proximité immédiate de la faculté. Niché au…",
-   "honoraires": "Honoraires à la charge du vendeur",
-   "terrain": "",
-   "photos": [
-    "img/53008303/photo0.jpg",
-    "img/53008303/photo1.jpg",
-    "img/53008303/photo2.jpg"
-   ],
-   "dpe": "img/53008303/dpe.svg",
-   "qr": "img/53008303/qr.svg"
   }
  ],
  "louer": [
@@ -346,7 +348,7 @@
   }
  ],
  "counts": {
-  "vente": 65,
+  "vente": 66,
   "location": 41
  },
  "agency": {
