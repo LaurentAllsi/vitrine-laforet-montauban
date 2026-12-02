@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:57",
+ "generated_at": "2026-12-02T11:06",
  "vente": [
   {
    "id": "53035357",
@@ -349,7 +349,7 @@
  ],
  "counts": {
   "vente": 66,
-  "location": 43
+  "location": 44
  },
  "agency": {
   "address": "15 allée de l’Empereur, 82000 Montauban",
