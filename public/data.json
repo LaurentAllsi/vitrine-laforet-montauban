@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T11:06",
+ "generated_at": "2026-12-03T04:06",
  "vente": [
   {
    "id": "53035357",
@@ -18,7 +18,7 @@
     "Piscine"
    ],
    "accroche": "",
-   "resume": "À Montauban, découvrez cet appartement de 3 pièces de 55 m² situé au 2? et dernier étage d'une copropriété. Son environnement calme, son balcon et l'accès à une piscine constituent ses…",
+   "resume": "À Montauban, découvrez cet appartement de 3 pièces de 55 m² situé au 2nd et dernier étage d'une copropriété. Son environnement calme, son balcon et l'accès à une piscine constituent ses…",
    "honoraires": "Honoraires à la charge du vendeur",
    "terrain": "",
    "photos": [
@@ -169,6 +169,37 @@
  ],
  "louer": [
   {
+   "id": "53050635",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53050635",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 680.0,
+   "surface": 60.0,
+   "rooms": "3",
+   "criteria": "60 m², 3 pièces, 2 chambres",
+   "new": true,
+   "exclusive": true,
+   "features": [
+    "Ascenseur"
+   ],
+   "accroche": "",
+   "resume": "Hyper centre de Montauban, nous vous proposons cet appartement de T3 au 3ème étage avec ascenseur. Traversant, très lumineux et très agréable avec ses grands balcons, cuisine, Séjour, 2…",
+   "loyer_hc": "628,00",
+   "charges": "52,00",
+   "depot": "628,00",
+   "honoraires": "Honoraires locataire : 600,00 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53050635/photo0.jpg",
+    "img/53050635/photo1.jpg",
+    "img/53050635/photo2.jpg"
+   ],
+   "dpe": "img/53050635/dpe.svg",
+   "qr": "img/53050635/qr.svg"
+  },
+  {
    "id": "53032419",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/castelsarrasin/appartement-1-piece-53032419",
@@ -227,6 +258,64 @@
    "qr": "img/53032403/qr.svg"
   },
   {
+   "id": "53032248",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-2-pieces-53032248",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 585.0,
+   "surface": 49.18,
+   "rooms": "2",
+   "criteria": "49 m², 2 pièces, 1 chambre",
+   "new": true,
+   "exclusive": true,
+   "features": [],
+   "accroche": "",
+   "resume": "Situé au sein d'une résidence sécurisée, à proximité du centre ville, découvrez ce bel appartement 2 pièces offrant un cadre de vie agréable et pratique au quotidien Il se compose d'une…",
+   "loyer_hc": "525,00",
+   "charges": "60,00",
+   "depot": "525,00",
+   "honoraires": "Honoraires locataire : 491,80 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53032248/photo0.jpg",
+    "img/53032248/photo1.jpg",
+    "img/53032248/photo2.jpg"
+   ],
+   "dpe": "img/53032248/dpe.svg",
+   "qr": "img/53032248/qr.svg"
+  },
+  {
+   "id": "21878919",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-21878919",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 505.0,
+   "surface": 52.92,
+   "rooms": "3",
+   "criteria": "53 m², 3 pièces, 2 chambres",
+   "new": true,
+   "exclusive": true,
+   "features": [],
+   "accroche": "",
+   "resume": "Quartier Villebourbon. Appartement 3 pièces, avenue Aristide Briand, au premier étage d'un petit immeuble composé d'une cuisine ouverte aménagée d'une plaque , hotte et réfrigérateur, un…",
+   "loyer_hc": "475,00",
+   "charges": "30,00",
+   "depot": "475,00",
+   "honoraires": "Honoraires locataire : 476,28 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/21878919/photo0.jpg",
+    "img/21878919/photo1.jpg",
+    "img/21878919/photo2.jpg"
+   ],
+   "dpe": "img/21878919/dpe.svg",
+   "qr": "img/21878919/qr.svg"
+  },
+  {
    "id": "53046290",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046290",
@@ -256,100 +345,11 @@
    ],
    "dpe": "img/53046290/dpe.svg",
    "qr": "img/53046290/qr.svg"
-  },
-  {
-   "id": "53046271",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046271",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 400.0,
-   "surface": 11.77,
-   "rooms": "1",
-   "criteria": "12 m², 1 pièce",
-   "new": true,
-   "exclusive": false,
-   "features": [
-    "Meublé"
-   ],
-   "accroche": "",
-   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 1er étage d'une petite copropriété…",
-   "loyer_hc": "380,00",
-   "charges": "20,00",
-   "depot": "760,00",
-   "honoraires": "Honoraires locataire : 129,47 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53046271/photo0.jpg",
-    "img/53046271/photo1.jpg",
-    "img/53046271/photo2.jpg"
-   ],
-   "dpe": "img/53046271/dpe.svg",
-   "qr": "img/53046271/qr.svg"
-  },
-  {
-   "id": "53042323",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/campsas/maison-5-pieces-53042323",
-   "type": "Maison",
-   "city": "Campsas",
-   "zip": "82370",
-   "price": 890.0,
-   "surface": 114.8,
-   "rooms": "5",
-   "criteria": "115 m², 5 pièces, 4 chambres",
-   "new": true,
-   "exclusive": false,
-   "features": [],
-   "accroche": "Maison à louer en bail précaire.",
-   "resume": "Cette maison de plain-pied se compose de quatre chambres, d'une cuisine, d'un séjour, d'une salle de bain et d'un WC séparé. Elle dispose également d'une terrasse, d'un double garage et…",
-   "loyer_hc": "",
-   "charges": "",
-   "depot": "890,00",
-   "honoraires": "Honoraires locataire : 445,00 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53042323/photo0.jpg",
-    "img/53042323/photo1.jpg",
-    "img/53042323/photo2.jpg"
-   ],
-   "dpe": "img/53042323/dpe.svg",
-   "qr": "img/53042323/qr.svg"
-  },
-  {
-   "id": "52979246",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/albias/maison-4-pieces-52979246",
-   "type": "Maison",
-   "city": "Albias",
-   "zip": "82350",
-   "price": 980.0,
-   "surface": 104.25,
-   "rooms": "4",
-   "criteria": "104 m², 4 pièces, 3 chambres",
-   "new": false,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "Maison plain pied 3 chambres avec jardin arboré et clôturé, cuisine aménagée d'un évier et hotte, séjour salle à manger et wc séparés. Disponible début janvier",
-   "loyer_hc": "950,00",
-   "charges": "30,00",
-   "depot": "950,00",
-   "honoraires": "Honoraires locataire : 938,25 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/52979246/photo0.jpg",
-    "img/52979246/photo1.jpg",
-    "img/52979246/photo2.jpg"
-   ],
-   "dpe": "img/52979246/dpe.svg",
-   "qr": "img/52979246/qr.svg"
   }
  ],
  "counts": {
   "vente": 66,
-  "location": 44
+  "location": 46
  },
  "agency": {
   "address": "15 allée de l’Empereur, 82000 Montauban",
