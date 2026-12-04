@@ -1,34 +1,6 @@
 {
- "generated_at": "2026-12-03T15:14",
+ "generated_at": "2026-12-04T05:26",
  "vente": [
-  {
-   "id": "53035357",
-   "kind": "vente",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/appartement-3-pieces-53035357",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 140000.0,
-   "surface": 55.0,
-   "rooms": "3",
-   "criteria": "55 m², 3 pièces, 2 chambres",
-   "new": true,
-   "exclusive": true,
-   "features": [
-    "Piscine"
-   ],
-   "accroche": "",
-   "resume": "À Montauban, découvrez cet appartement de 3 pièces de 55 m² situé au 2nd et dernier étage d'une copropriété. Son environnement calme, son balcon et l'accès à une piscine constituent ses…",
-   "honoraires": "Honoraires à la charge du vendeur",
-   "terrain": "",
-   "photos": [
-    "img/53035357/photo0.jpg",
-    "img/53035357/photo1.jpg",
-    "img/53035357/photo2.jpg"
-   ],
-   "dpe": "img/53035357/dpe.svg",
-   "qr": "img/53035357/qr.svg"
-  },
   {
    "id": "53032596",
    "kind": "vente",
@@ -84,6 +56,34 @@
    ],
    "dpe": "img/22335933/dpe.svg",
    "qr": "img/22335933/qr.svg"
+  },
+  {
+   "id": "53035357",
+   "kind": "vente",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/appartement-3-pieces-53035357",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 140000.0,
+   "surface": 55.0,
+   "rooms": "3",
+   "criteria": "55 m², 3 pièces, 2 chambres",
+   "new": false,
+   "exclusive": true,
+   "features": [
+    "Piscine"
+   ],
+   "accroche": "",
+   "resume": "À Montauban, découvrez cet appartement de 3 pièces de 55 m² situé au 2nd et dernier étage d'une copropriété. Son environnement calme, son balcon et l'accès à une piscine constituent ses…",
+   "honoraires": "Honoraires à la charge du vendeur",
+   "terrain": "",
+   "photos": [
+    "img/53035357/photo0.jpg",
+    "img/53035357/photo1.jpg",
+    "img/53035357/photo2.jpg"
+   ],
+   "dpe": "img/53035357/dpe.svg",
+   "qr": "img/53035357/qr.svg"
   },
   {
    "id": "53017625",
@@ -314,16 +314,16 @@
    "qr": "img/21878919/qr.svg"
   },
   {
-   "id": "53046290",
+   "id": "53046368",
    "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046290",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-2-pieces-53046368",
    "type": "Appartement",
    "city": "Montauban",
    "zip": "82000",
-   "price": 400.0,
-   "surface": 12.35,
-   "rooms": "1",
-   "criteria": "12 m², 1 pièce",
+   "price": 560.0,
+   "surface": 41.29,
+   "rooms": "2",
+   "criteria": "41 m², 2 pièces, 1 chambre",
    "new": true,
    "exclusive": false,
    "features": [
@@ -331,22 +331,22 @@
    ],
    "accroche": "",
    "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 2ème étage d'une petite copropriété…",
-   "loyer_hc": "380,00",
-   "charges": "20,00",
-   "depot": "760,00",
-   "honoraires": "Honoraires locataire : 135,85 € TTC",
+   "loyer_hc": "525,00",
+   "charges": "35,00",
+   "depot": "1 050,00",
+   "honoraires": "Honoraires locataire : 412,90 € TTC",
    "dispo": "",
    "photos": [
-    "img/53046290/photo0.jpg",
-    "img/53046290/photo1.jpg",
-    "img/53046290/photo2.jpg"
+    "img/53046368/photo0.jpg",
+    "img/53046368/photo1.jpg",
+    "img/53046368/photo2.jpg"
    ],
-   "dpe": "img/53046290/dpe.svg",
-   "qr": "img/53046290/qr.svg"
+   "dpe": "img/53046368/dpe.svg",
+   "qr": "img/53046368/qr.svg"
   }
  ],
  "counts": {
-  "vente": 65,
+  "vente": 64,
   "location": 47
  },
  "agency": {
