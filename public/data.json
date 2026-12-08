@@ -1,34 +1,6 @@
 {
- "generated_at": "2026-12-07T15:56",
+ "generated_at": "2026-12-08T02:28",
  "vente": [
-  {
-   "id": "53032596",
-   "kind": "vente",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/maison-5-pieces-53032596",
-   "type": "Maison",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 379800.0,
-   "surface": 214.0,
-   "rooms": "5",
-   "criteria": "214 m², 5 pièces, 4 chambres",
-   "new": true,
-   "exclusive": false,
-   "features": [
-    "Cheminée"
-   ],
-   "accroche": "",
-   "resume": "À Montauban, dans un environnement calme et à proximité du centre-ville, cette maison construite en 1990 développe 214 m² habitables sur une parcelle de 1 911 m². Elle se distingue par ses…",
-   "honoraires": "Honoraires à la charge du vendeur",
-   "terrain": "1911",
-   "photos": [
-    "img/53032596/photo0.jpg",
-    "img/53032596/photo1.jpg",
-    "img/53032596/photo2.jpg"
-   ],
-   "dpe": "img/53032596/dpe.svg",
-   "qr": "img/53032596/qr.svg"
-  },
   {
    "id": "53035357",
    "kind": "vente",
@@ -161,6 +133,30 @@
    ],
    "dpe": "img/52996514/dpe.svg",
    "qr": "img/52996514/qr.svg"
+  },
+  {
+   "id": "52994508",
+   "kind": "vente",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/terrain-52994508",
+   "type": "Terrain",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 61500.0,
+   "surface": 0.0,
+   "rooms": "0",
+   "criteria": "730 m²",
+   "new": false,
+   "exclusive": true,
+   "features": [],
+   "accroche": "",
+   "resume": "À proximité immédiate du centre-ville de Montauban, découvrez ce terrain constructible de 730 m², idéal pour réaliser votre projet de construction. Son emplacement privilégié vous permet de…",
+   "honoraires": "Honoraires à la charge du vendeur",
+   "terrain": "730",
+   "photos": [
+    "img/52994508/photo0.jpg"
+   ],
+   "dpe": "",
+   "qr": "img/52994508/qr.svg"
   }
  ],
  "louer": [
@@ -194,64 +190,6 @@
    ],
    "dpe": "img/53050635/dpe.svg",
    "qr": "img/53050635/qr.svg"
-  },
-  {
-   "id": "53032419",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/castelsarrasin/appartement-1-piece-53032419",
-   "type": "Appartement",
-   "city": "Castelsarrasin",
-   "zip": "82100",
-   "price": 520.0,
-   "surface": 43.88,
-   "rooms": "1",
-   "criteria": "44 m², 1 pièce",
-   "new": true,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "Au coeur du centre ville de Castelsarrasin, proche de toutes les commodités venez découvrir ce studio en rez de chaussée il se compose d'une pièce à vivre, placard, cuisine, wc avec coin…",
-   "loyer_hc": "500,00",
-   "charges": "20,00",
-   "depot": "500,00",
-   "honoraires": "Honoraires locataire : 438,80 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53032419/photo0.jpg",
-    "img/53032419/photo1.jpg",
-    "img/53032419/photo2.jpg"
-   ],
-   "dpe": "img/53032419/dpe.svg",
-   "qr": "img/53032419/qr.svg"
-  },
-  {
-   "id": "53032403",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/castelsarrasin/appartement-2-pieces-53032403",
-   "type": "Appartement",
-   "city": "Castelsarrasin",
-   "zip": "82100",
-   "price": 580.0,
-   "surface": 49.54,
-   "rooms": "2",
-   "criteria": "50 m², 2 pièces, 1 chambre",
-   "new": true,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "Au coeur du centre ville de Castelsarrasin, proche de toutes les commodités venez découvrir cet appartement 2 pièces au 2ème et dernier étage il se compose d'une entrée, salle d'eau avec…",
-   "loyer_hc": "560,00",
-   "charges": "20,00",
-   "depot": "560,00",
-   "honoraires": "Honoraires locataire : 495,40 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53032403/photo0.jpg",
-    "img/53032403/photo1.jpg",
-    "img/53032403/photo2.jpg"
-   ],
-   "dpe": "img/53032403/dpe.svg",
-   "qr": "img/53032403/qr.svg"
   },
   {
    "id": "53032248",
@@ -341,6 +279,68 @@
    ],
    "dpe": "img/53046368/dpe.svg",
    "qr": "img/53046368/qr.svg"
+  },
+  {
+   "id": "53046290",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046290",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 400.0,
+   "surface": 12.35,
+   "rooms": "1",
+   "criteria": "12 m², 1 pièce",
+   "new": true,
+   "exclusive": false,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 2ème étage d'une petite copropriété…",
+   "loyer_hc": "380,00",
+   "charges": "20,00",
+   "depot": "760,00",
+   "honoraires": "Honoraires locataire : 135,85 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53046290/photo0.jpg",
+    "img/53046290/photo1.jpg",
+    "img/53046290/photo2.jpg"
+   ],
+   "dpe": "img/53046290/dpe.svg",
+   "qr": "img/53046290/qr.svg"
+  },
+  {
+   "id": "53046271",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046271",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 400.0,
+   "surface": 11.77,
+   "rooms": "1",
+   "criteria": "12 m², 1 pièce",
+   "new": true,
+   "exclusive": false,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 1er étage d'une petite copropriété…",
+   "loyer_hc": "380,00",
+   "charges": "20,00",
+   "depot": "760,00",
+   "honoraires": "Honoraires locataire : 129,47 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53046271/photo0.jpg",
+    "img/53046271/photo1.jpg",
+    "img/53046271/photo2.jpg"
+   ],
+   "dpe": "img/53046271/dpe.svg",
+   "qr": "img/53046271/qr.svg"
   }
  ],
  "counts": {
