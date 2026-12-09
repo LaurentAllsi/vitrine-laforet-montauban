@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:42",
+ "generated_at": "2026-12-09T18:12",
  "vente": [
   {
    "id": "53035357",
@@ -227,7 +227,7 @@
    "type": "Appartement",
    "city": "Montauban",
    "zip": "82000",
-   "price": 505.0,
+   "price": 495.0,
    "surface": 52.92,
    "rooms": "3",
    "criteria": "53 m², 3 pièces, 2 chambres",
@@ -236,9 +236,9 @@
    "features": [],
    "accroche": "",
    "resume": "Quartier Villebourbon. Appartement 3 pièces, avenue Aristide Briand, au premier étage d'un petit immeuble composé d'une cuisine ouverte aménagée d'une plaque , hotte et réfrigérateur, un…",
-   "loyer_hc": "475,00",
+   "loyer_hc": "465,00",
    "charges": "30,00",
-   "depot": "475,00",
+   "depot": "465,00",
    "honoraires": "Honoraires locataire : 476,28 € TTC",
    "dispo": "",
    "photos": [
@@ -344,8 +344,8 @@
   }
  ],
  "counts": {
-  "vente": 64,
-  "location": 43
+  "vente": 63,
+  "location": 45
  },
  "agency": {
   "address": "15 allée de l’Empereur, 82000 Montauban",
