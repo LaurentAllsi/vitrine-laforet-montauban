@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T06:04",
+ "generated_at": "2026-12-11T21:12",
  "vente": [
   {
    "id": "53035357",
@@ -239,7 +239,7 @@
    "loyer_hc": "",
    "charges": "",
    "depot": "1 020,00",
-   "honoraires": "",
+   "honoraires": "Honoraires locataire : 965,43 € TTC",
    "dispo": "",
    "photos": [
     "img/53056856/photo0.jpg",
