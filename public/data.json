@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:12",
+ "generated_at": "2026-12-12T06:01",
  "vente": [
   {
    "id": "53035357",
@@ -281,70 +281,66 @@
    "qr": "img/53046368/qr.svg"
   },
   {
-   "id": "53046290",
+   "id": "53032419",
    "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046290",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/castelsarrasin/appartement-1-piece-53032419",
    "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 400.0,
-   "surface": 12.35,
+   "city": "Castelsarrasin",
+   "zip": "82100",
+   "price": 520.0,
+   "surface": 43.88,
    "rooms": "1",
-   "criteria": "12 m², 1 pièce",
-   "new": true,
-   "exclusive": false,
-   "features": [
-    "Meublé"
-   ],
+   "criteria": "44 m², 1 pièce",
+   "new": false,
+   "exclusive": true,
+   "features": [],
    "accroche": "",
-   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 2ème étage d'une petite copropriété…",
-   "loyer_hc": "380,00",
+   "resume": "Au coeur du centre ville de Castelsarrasin, proche de toutes les commodités venez découvrir ce studio en rez de chaussée il se compose d'une pièce à vivre, placard, cuisine, wc avec coin…",
+   "loyer_hc": "500,00",
    "charges": "20,00",
-   "depot": "760,00",
-   "honoraires": "Honoraires locataire : 135,85 € TTC",
+   "depot": "500,00",
+   "honoraires": "Honoraires locataire : 438,80 € TTC",
    "dispo": "",
    "photos": [
-    "img/53046290/photo0.jpg",
-    "img/53046290/photo1.jpg",
-    "img/53046290/photo2.jpg"
+    "img/53032419/photo0.jpg",
+    "img/53032419/photo1.jpg",
+    "img/53032419/photo2.jpg"
    ],
-   "dpe": "img/53046290/dpe.svg",
-   "qr": "img/53046290/qr.svg"
+   "dpe": "img/53032419/dpe.svg",
+   "qr": "img/53032419/qr.svg"
   },
   {
-   "id": "53046271",
+   "id": "53032403",
    "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-53046271",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/castelsarrasin/appartement-2-pieces-53032403",
    "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 400.0,
-   "surface": 11.77,
-   "rooms": "1",
-   "criteria": "12 m², 1 pièce",
-   "new": true,
-   "exclusive": false,
-   "features": [
-    "Meublé"
-   ],
+   "city": "Castelsarrasin",
+   "zip": "82100",
+   "price": 580.0,
+   "surface": 49.54,
+   "rooms": "2",
+   "criteria": "50 m², 2 pièces, 1 chambre",
+   "new": false,
+   "exclusive": true,
+   "features": [],
    "accroche": "",
-   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 1er étage d'une petite copropriété…",
-   "loyer_hc": "380,00",
+   "resume": "Au coeur du centre ville de Castelsarrasin, proche de toutes les commodités venez découvrir cet appartement 2 pièces au 2ème et dernier étage il se compose d'une entrée, salle d'eau avec…",
+   "loyer_hc": "560,00",
    "charges": "20,00",
-   "depot": "760,00",
-   "honoraires": "Honoraires locataire : 129,47 € TTC",
+   "depot": "560,00",
+   "honoraires": "Honoraires locataire : 495,40 € TTC",
    "dispo": "",
    "photos": [
-    "img/53046271/photo0.jpg",
-    "img/53046271/photo1.jpg",
-    "img/53046271/photo2.jpg"
+    "img/53032403/photo0.jpg",
+    "img/53032403/photo1.jpg",
+    "img/53032403/photo2.jpg"
    ],
-   "dpe": "img/53046271/dpe.svg",
-   "qr": "img/53046271/qr.svg"
+   "dpe": "img/53032403/dpe.svg",
+   "qr": "img/53032403/qr.svg"
   }
  ],
  "counts": {
-  "vente": 63,
+  "vente": 62,
   "location": 43
  },
  "agency": {
