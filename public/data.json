@@ -1,6 +1,34 @@
 {
- "generated_at": "2026-12-14T03:56",
+ "generated_at": "2026-12-14T21:22",
  "vente": [
+  {
+   "id": "53067172",
+   "kind": "vente",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/appartement-1-piece-53067172",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 87500.0,
+   "surface": 43.26,
+   "rooms": "1",
+   "criteria": "43 m², 1 pièce",
+   "new": true,
+   "exclusive": true,
+   "features": [
+    "Ascenseur"
+   ],
+   "accroche": "",
+   "resume": "Situé en rez-de-chaussée d'une copropriété de 192 lots, dont 86 lots d'habitation, calme et sécurisée à Montauban. En très bon état général, ce bien dispose d'un balcon et d'un agencement…",
+   "honoraires": "Honoraires à la charge du vendeur",
+   "terrain": "",
+   "photos": [
+    "img/53067172/photo0.jpg",
+    "img/53067172/photo1.jpg",
+    "img/53067172/photo2.jpg"
+   ],
+   "dpe": "img/53067172/dpe.svg",
+   "qr": "img/53067172/qr.svg"
+  },
   {
    "id": "53035357",
    "kind": "vente",
@@ -133,30 +161,6 @@
    ],
    "dpe": "img/52996514/dpe.svg",
    "qr": "img/52996514/qr.svg"
-  },
-  {
-   "id": "52994508",
-   "kind": "vente",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/acheter/montauban/terrain-52994508",
-   "type": "Terrain",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 61500.0,
-   "surface": 0.0,
-   "rooms": "0",
-   "criteria": "730 m²",
-   "new": false,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "À proximité immédiate du centre-ville de Montauban, découvrez ce terrain constructible de 730 m², idéal pour réaliser votre projet de construction. Son emplacement privilégié vous permet de…",
-   "honoraires": "Honoraires à la charge du vendeur",
-   "terrain": "730",
-   "photos": [
-    "img/52994508/photo0.jpg"
-   ],
-   "dpe": "",
-   "qr": "img/52994508/qr.svg"
   }
  ],
  "louer": [
@@ -227,7 +231,7 @@
    "type": "Maison",
    "city": "Saint Etienne De Tulmont",
    "zip": "82410",
-   "price": 1020.0,
+   "price": 1080.0,
    "surface": 107.27,
    "rooms": "5",
    "criteria": "107 m², 5 pièces, 4 chambres",
@@ -238,7 +242,7 @@
    "resume": "Située sur la commune de Saint-Étienne-de-Tulmont, venez découvrir cette agréable maison T5 de 107 m2, offrant de beaux volumes et un cadre de vie agréable. Elle se compose d'une cuisine…",
    "loyer_hc": "",
    "charges": "",
-   "depot": "1 020,00",
+   "depot": "1 080,00",
    "honoraires": "Honoraires locataire : 965,43 € TTC",
    "dispo": "",
    "photos": [
@@ -340,7 +344,7 @@
   }
  ],
  "counts": {
-  "vente": 62,
+  "vente": 63,
   "location": 43
  },
  "agency": {
