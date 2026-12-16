@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:15",
+ "generated_at": "2026-12-16T00:37",
  "vente": [
   {
    "id": "53067172",
@@ -165,66 +165,6 @@
  ],
  "louer": [
   {
-   "id": "53050635",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53050635",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 680.0,
-   "surface": 60.0,
-   "rooms": "3",
-   "criteria": "60 m², 3 pièces, 2 chambres",
-   "new": true,
-   "exclusive": true,
-   "features": [
-    "Ascenseur"
-   ],
-   "accroche": "",
-   "resume": "Hyper centre de Montauban, nous vous proposons cet appartement de T3 au 3ème étage avec ascenseur. Traversant, très lumineux et très agréable avec ses grands balcons, cuisine, Séjour, 2…",
-   "loyer_hc": "628,00",
-   "charges": "52,00",
-   "depot": "628,00",
-   "honoraires": "Honoraires locataire : 600,00 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53050635/photo0.jpg",
-    "img/53050635/photo1.jpg",
-    "img/53050635/photo2.jpg"
-   ],
-   "dpe": "img/53050635/dpe.svg",
-   "qr": "img/53050635/qr.svg"
-  },
-  {
-   "id": "21878919",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-21878919",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 495.0,
-   "surface": 52.92,
-   "rooms": "3",
-   "criteria": "53 m², 3 pièces, 2 chambres",
-   "new": true,
-   "exclusive": true,
-   "features": [],
-   "accroche": "",
-   "resume": "Quartier Villebourbon. Appartement 3 pièces, avenue Aristide Briand, au premier étage d'un petit immeuble composé d'une cuisine ouverte aménagée d'une plaque , hotte et réfrigérateur, un…",
-   "loyer_hc": "465,00",
-   "charges": "30,00",
-   "depot": "465,00",
-   "honoraires": "Honoraires locataire : 476,28 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/21878919/photo0.jpg",
-    "img/21878919/photo1.jpg",
-    "img/21878919/photo2.jpg"
-   ],
-   "dpe": "img/21878919/dpe.svg",
-   "qr": "img/21878919/qr.svg"
-  },
-  {
    "id": "53046368",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-2-pieces-53046368",
@@ -254,6 +194,37 @@
    ],
    "dpe": "img/53046368/dpe.svg",
    "qr": "img/53046368/qr.svg"
+  },
+  {
+   "id": "53050635",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53050635",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 680.0,
+   "surface": 60.0,
+   "rooms": "3",
+   "criteria": "60 m², 3 pièces, 2 chambres",
+   "new": false,
+   "exclusive": true,
+   "features": [
+    "Ascenseur"
+   ],
+   "accroche": "",
+   "resume": "Hyper centre de Montauban, nous vous proposons cet appartement de T3 au 3ème étage avec ascenseur. Traversant, très lumineux et très agréable avec ses grands balcons, cuisine, Séjour, 2…",
+   "loyer_hc": "628,00",
+   "charges": "52,00",
+   "depot": "628,00",
+   "honoraires": "Honoraires locataire : 600,00 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53050635/photo0.jpg",
+    "img/53050635/photo1.jpg",
+    "img/53050635/photo2.jpg"
+   ],
+   "dpe": "img/53050635/dpe.svg",
+   "qr": "img/53050635/qr.svg"
   },
   {
    "id": "53032419",
@@ -341,6 +312,35 @@
    ],
    "dpe": "img/52979246/dpe.svg",
    "qr": "img/52979246/qr.svg"
+  },
+  {
+   "id": "52562203",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-5-pieces-52562203",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 990.0,
+   "surface": 172.54,
+   "rooms": "5",
+   "criteria": "173 m², 5 pièces, 3 chambres",
+   "new": false,
+   "exclusive": true,
+   "features": [],
+   "accroche": "",
+   "resume": "Exclusivité, situé au sein d'un bel hôtel particulier en plein coeur du centre ville, cet appartement de 172m2 en rez de chaussée offre un cadre de vie exceptionnel. Le bien comprend : - un…",
+   "loyer_hc": "940,00",
+   "charges": "50,00",
+   "depot": "940,00",
+   "honoraires": "Honoraires locataire : 1 217,62 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/52562203/photo0.jpg",
+    "img/52562203/photo1.jpg",
+    "img/52562203/photo2.jpg"
+   ],
+   "dpe": "img/52562203/dpe.svg",
+   "qr": "img/52562203/qr.svg"
   }
  ],
  "counts": {
