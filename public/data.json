@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:19",
+ "generated_at": "2026-12-17T11:10",
  "vente": [
   {
    "id": "53070443",
@@ -163,37 +163,6 @@
  ],
  "louer": [
   {
-   "id": "53046368",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-2-pieces-53046368",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 560.0,
-   "surface": 41.29,
-   "rooms": "2",
-   "criteria": "41 m², 2 pièces, 1 chambre",
-   "new": true,
-   "exclusive": false,
-   "features": [
-    "Meublé"
-   ],
-   "accroche": "",
-   "resume": "Centre ville de Montauban, grand rue villenouvelle venez découvrir ce studio entièrement meublé vous permettant de poser vos valises immédiatement ! Au 2ème étage d'une petite copropriété…",
-   "loyer_hc": "525,00",
-   "charges": "35,00",
-   "depot": "1 050,00",
-   "honoraires": "Honoraires locataire : 412,90 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53046368/photo0.jpg",
-    "img/53046368/photo1.jpg",
-    "img/53046368/photo2.jpg"
-   ],
-   "dpe": "img/53046368/dpe.svg",
-   "qr": "img/53046368/qr.svg"
-  },
-  {
    "id": "53050635",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53050635",
@@ -339,10 +308,42 @@
    ],
    "dpe": "img/52562203/dpe.svg",
    "qr": "img/52562203/qr.svg"
+  },
+  {
+   "id": "52399075",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-52399075",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 480.0,
+   "surface": 24.0,
+   "rooms": "1",
+   "criteria": "24 m², 1 pièce",
+   "new": false,
+   "exclusive": true,
+   "features": [
+    "Ascenseur",
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "À louer à Montauban, appartement meublé d'une pièce de 24 m² situé au 1er étage d'une résidence de 2 étages construite en 1949. Ce logement bénéficie d'un ascenseur, un équipement peu…",
+   "loyer_hc": "440,00",
+   "charges": "40,00",
+   "depot": "920",
+   "honoraires": "Honoraires locataire : 264,00 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/52399075/photo0.jpg",
+    "img/52399075/photo1.jpg",
+    "img/52399075/photo2.jpg"
+   ],
+   "dpe": "img/52399075/dpe.svg",
+   "qr": "img/52399075/qr.svg"
   }
  ],
  "counts": {
-  "vente": 65,
+  "vente": 63,
   "location": 43
  },
  "agency": {
