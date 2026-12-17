@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:10",
+ "generated_at": "2026-12-17T18:00",
  "vente": [
   {
    "id": "53070443",
@@ -163,6 +163,37 @@
  ],
  "louer": [
   {
+   "id": "53074238",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53074238",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 760.0,
+   "surface": 56.0,
+   "rooms": "3",
+   "criteria": "56 m², 3 pièces, 2 chambres",
+   "new": false,
+   "exclusive": true,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Montauban centre, appartement duplex, de charme meublé avec goût, au 2è et dernier étage d'une petite copropriété. Bel espace de vie, avec une cuisine us, complétement équipée, pour les…",
+   "loyer_hc": "725,00",
+   "charges": "35,00",
+   "depot": "1 450,00",
+   "honoraires": "Honoraires locataire : 380,78 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53074238/photo0.jpg",
+    "img/53074238/photo1.jpg",
+    "img/53074238/photo2.jpg"
+   ],
+   "dpe": "img/53074238/dpe.svg",
+   "qr": "img/53074238/qr.svg"
+  },
+  {
    "id": "53050635",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53050635",
@@ -308,43 +339,11 @@
    ],
    "dpe": "img/52562203/dpe.svg",
    "qr": "img/52562203/qr.svg"
-  },
-  {
-   "id": "52399075",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-1-piece-52399075",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 480.0,
-   "surface": 24.0,
-   "rooms": "1",
-   "criteria": "24 m², 1 pièce",
-   "new": false,
-   "exclusive": true,
-   "features": [
-    "Ascenseur",
-    "Meublé"
-   ],
-   "accroche": "",
-   "resume": "À louer à Montauban, appartement meublé d'une pièce de 24 m² situé au 1er étage d'une résidence de 2 étages construite en 1949. Ce logement bénéficie d'un ascenseur, un équipement peu…",
-   "loyer_hc": "440,00",
-   "charges": "40,00",
-   "depot": "920",
-   "honoraires": "Honoraires locataire : 264,00 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/52399075/photo0.jpg",
-    "img/52399075/photo1.jpg",
-    "img/52399075/photo2.jpg"
-   ],
-   "dpe": "img/52399075/dpe.svg",
-   "qr": "img/52399075/qr.svg"
   }
  ],
  "counts": {
-  "vente": 63,
-  "location": 43
+  "vente": 64,
+  "location": 44
  },
  "agency": {
   "address": "15 allée de l’Empereur, 82000 Montauban",
