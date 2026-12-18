@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:00",
+ "generated_at": "2026-12-18T10:42",
  "vente": [
   {
    "id": "53070443",
@@ -173,7 +173,7 @@
    "surface": 56.0,
    "rooms": "3",
    "criteria": "56 m², 3 pièces, 2 chambres",
-   "new": false,
+   "new": true,
    "exclusive": true,
    "features": [
     "Meublé"
