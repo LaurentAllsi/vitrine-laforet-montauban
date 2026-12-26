@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:55",
+ "generated_at": "2026-12-26T11:12",
  "vente": [
   {
    "id": "53070443",
@@ -36,7 +36,7 @@
    "surface": 43.26,
    "rooms": "1",
    "criteria": "43 m², 1 pièce",
-   "new": true,
+   "new": false,
    "exclusive": true,
    "features": [
     "Ascenseur"
