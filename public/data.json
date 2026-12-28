@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:33",
+ "generated_at": "2026-12-28T22:52",
  "vente": [
   {
    "id": "53070443",
@@ -344,7 +344,7 @@
   }
  ],
  "counts": {
-  "vente": 64,
+  "vente": 63,
   "location": 42
  },
  "agency": {
