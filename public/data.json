@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T20:18",
+ "generated_at": "2026-12-30T19:50",
  "vente": [
   {
    "id": "53070443",
@@ -12,7 +12,7 @@
    "surface": 200.0,
    "rooms": "0",
    "criteria": "200 m²",
-   "new": true,
+   "new": false,
    "exclusive": true,
    "features": [],
    "accroche": "Au centre de Montauban, spécial investisseur pour cet immeuble.",
