@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:50",
+ "generated_at": "2026-12-31T12:36",
  "vente": [
   {
    "id": "53070443",
@@ -163,37 +163,6 @@
  ],
  "louer": [
   {
-   "id": "53074238",
-   "kind": "location",
-   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53074238",
-   "type": "Appartement",
-   "city": "Montauban",
-   "zip": "82000",
-   "price": 760.0,
-   "surface": 56.0,
-   "rooms": "3",
-   "criteria": "56 m², 3 pièces, 2 chambres",
-   "new": true,
-   "exclusive": true,
-   "features": [
-    "Meublé"
-   ],
-   "accroche": "",
-   "resume": "Montauban centre, appartement duplex, de charme meublé avec goût, au 2è et dernier étage d'une petite copropriété. Bel espace de vie, avec une cuisine us, complétement équipée, pour les…",
-   "loyer_hc": "725,00",
-   "charges": "35,00",
-   "depot": "1 450,00",
-   "honoraires": "Honoraires locataire : 380,78 € TTC",
-   "dispo": "",
-   "photos": [
-    "img/53074238/photo0.jpg",
-    "img/53074238/photo1.jpg",
-    "img/53074238/photo2.jpg"
-   ],
-   "dpe": "img/53074238/dpe.svg",
-   "qr": "img/53074238/qr.svg"
-  },
-  {
    "id": "53074139",
    "kind": "location",
    "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53074139",
@@ -223,6 +192,37 @@
    ],
    "dpe": "img/53074139/dpe.svg",
    "qr": "img/53074139/qr.svg"
+  },
+  {
+   "id": "53074238",
+   "kind": "location",
+   "url": "https://www.laforet.com/agence-immobiliere/montauban/louer/montauban/appartement-3-pieces-53074238",
+   "type": "Appartement",
+   "city": "Montauban",
+   "zip": "82000",
+   "price": 760.0,
+   "surface": 56.0,
+   "rooms": "3",
+   "criteria": "56 m², 3 pièces, 2 chambres",
+   "new": false,
+   "exclusive": true,
+   "features": [
+    "Meublé"
+   ],
+   "accroche": "",
+   "resume": "Montauban centre, appartement duplex, de charme meublé avec goût, au 2è et dernier étage d'une petite copropriété. Bel espace de vie, avec une cuisine us, complétement équipée, pour les…",
+   "loyer_hc": "725,00",
+   "charges": "35,00",
+   "depot": "1 450,00",
+   "honoraires": "Honoraires locataire : 380,78 € TTC",
+   "dispo": "",
+   "photos": [
+    "img/53074238/photo0.jpg",
+    "img/53074238/photo1.jpg",
+    "img/53074238/photo2.jpg"
+   ],
+   "dpe": "img/53074238/dpe.svg",
+   "qr": "img/53074238/qr.svg"
   },
   {
    "id": "53050635",
